@@ -1,0 +1,373 @@
+/* --- Style global --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f9fb;
+  color: #333;
+  line-height: 1.6;
+  padding-top: 80px; /* espace pour la barre fixe */
+}
+
+/* --- Barre de navigation fixe --- */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #004080;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: auto;
+  padding: 10px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+  border-radius: 5px;
+}
+
+/* --- Liens du menu --- */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #ffd700;
+}
+
+/* --- Bouton menu mobile --- */
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* --- Page d’en-tête --- */
+.page-header {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 90px 10px 40px;
+}
+
+.page-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+/* --- Sections principales --- */
+.about-section,
+.mission-section,
+.governance,
+.team-section {
+  width: 85%;
+  margin: 50px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+.about-section{
+  top: 100%
+}
+
+.about-section h2,
+.mission-section h2,
+.governance h2,
+.team-section h2 {
+  color: #004080;
+  text-align: center;
+  margin-bottom: 20px;
+}
+/* notre histoire */
+
+#parcours-2025 img {
+  display: block;        /* Transforme l'image en élément bloc */
+  margin-left: auto;     /* Centre horizontalement */
+  margin-right: auto;
+  max-width: 100%;       /* Adapte la taille */
+  height: auto;
+}
+
+
+/* --- Boîtes Mission/Vision/Valeurs --- */
+.mission-box {
+  background: #f2f7ff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.mission-box h3 {
+  color: #004080;
+  margin-bottom: 10px;
+}
+
+.mission-box ul {
+  margin-left: 40px;
+}
+
+/* --- Structure organisationnelle --- */
+.governance ul {
+  margin-left: 20px;
+  list-style-type: disc;
+}
+/* Section structure organisationnelle */
+#structure {
+  display: flex;
+  flex-wrap: wrap;          /* Permet le passage en colonne sur mobile */
+  align-items: flex-start;  /* Aligne les éléments en haut */
+  gap: 2rem;                /* Espace entre les deux colonnes */
+  margin-bottom: 2rem;
+}
+
+#structure > h2 {
+  width: 100%;              /* Le titre prend toute la largeur */
+  margin-bottom: 1rem;
+}
+
+/* Bloc de gauche (texte) */
+#presentation {
+  flex: 2 1 300px;          /* Prend plus d'espace que l'image */
+  min-width: 250px;
+  justify-content: center;
+}
+
+/* Bloc de droite (image + légende) */
+#organigramme-block {
+  flex: 1 1 300px;          /* Prend moins d'espace */
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;   /* Image puis légende en colonne */
+  align-items: center;      /* Centre les éléments horizontalement */
+  
+}
+
+#organigramme-block img {
+  max-width: 100%;          /* Image responsive */
+  height: auto;
+  display: block;
+  margin-bottom: 1rem;      /* Espace sous l'image */
+}
+
+
+
+/* Responsive : sur mobile, les blocs passent l'un sous l'autre */
+@media (max-width: 700px) {
+  #structure {
+    gap: 1rem;
+  }
+  #presentation, #organigramme-block {
+    flex: 1 1 100%;         /* Chaque bloc prend toute la largeur */
+  }
+}
+
+/* --- Section équipe --- */
+/* --- Section Conseil d’Administration --- */
+.team-section {
+  width: 90%;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.team-section h2 {
+  color: #004080;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+/* --- Grille principale --- */
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 30px; /* espacement horizontal et vertical */
+  position: relative;
+}
+
+/* --- Section conseil d'administration --- */
+.team-section {
+  width: 90%;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.team-section h2 {
+  color: #004080;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+/* --- Grille du conseil --- */
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 60px; /* vertical / horizontal spacing */
+}
+
+/* --- Style des cartes membres --- */
+.member {
+  flex: 1 1 200px;
+  max-width: 200px;
+  text-align: center;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.member img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.member h3 {
+  color: #004080;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.member p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* --- Disposition 4 + 2 centrée --- */
+.member:nth-child(1),
+.member:nth-child(2),
+.member:nth-child(3),
+.member:nth-child(4) {
+  order: 1; /* première ligne */
+}
+
+.member:nth-child(5),
+.member:nth-child(6) {
+  order: 2; /* deuxième ligne */
+}
+
+/* Centrage précis des 2 derniers */
+@media (min-width: 992px) {
+  .team-grid {
+    justify-content: center;
+  }
+
+  .member:nth-child(5),
+  .member:nth-child(6) {
+    margin-top: 40px; /* espace entre les lignes */
+  }
+
+  .member:nth-child(5) {
+    margin-right: 120px; /* décalage vers la gauche */
+  }
+
+  .member:nth-child(6) {
+    margin-left: 120px; /* décalage vers la droite */
+  }
+}
+
+/* --- Mobile : empilement vertical propre --- */
+@media (max-width: 768px) {
+  .team-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .member {
+    max-width: 250px;
+    width: 100%;
+  }
+
+  .member:nth-child(5),
+  .member:nth-child(6) {
+    margin: 20px 0 0 0;
+  }
+}
+
+/* --- Pied de page --- */
+footer {
+  background: #00264d;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 60px;
+}
+
+footer .socials a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+footer .socials a:hover {
+  text-decoration: underline;
+}
+
+/* --- Responsive (mobile) --- */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #003366;
+    padding: 20px;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 60%;
+    border-radius: 5px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+p{
+  text-align: justify;
+  text-decoration-color: black;
+}
+.p-header{
+  text-align: center;
+}

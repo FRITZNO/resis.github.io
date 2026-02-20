@@ -1,0 +1,246 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f7f9fb;
+  color: #333;
+  padding-top: 80px;
+}
+
+/* Barre de navigation fixe */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #004080;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+  padding: 10px 0;
+}
+
+.logo img {
+  height: 50px;
+}
+.resis{
+  width: 100px;
+  height: 90px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #ffd700;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* En-tête de page */
+.page-header {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 100px 20px 60px;
+}
+
+/* Coordonnées */
+/* --- Section Informations de contact --- */
+.contact-info {
+  display: flex;                 /* ✅ affichage horizontal */
+  justify-content: center;       /* centre horizontalement */
+  align-items: stretch;          /* même hauteur pour les blocs */
+  flex-wrap: wrap;               /* s’adapte si l’écran est trop petit */
+  gap: 30px;                     /* espace entre les blocs */
+  width: 90%;
+  margin: 60px auto;
+}
+
+.info-box {
+  flex: 1 1 300px;               /* largeur adaptable avec min 300px */
+  background: #ffffff;
+  text-align: center;
+  padding: 25px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.info-box h2 {
+  color: #004080;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; /* espace entre icône et texte */
+}
+
+.info-box h3 {
+  color: #050505;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.info-box a {
+  color: #004080;
+  text-decoration: none;
+}
+
+.info-box a:hover {
+  text-decoration: underline;
+}
+
+/* --- Icônes Font Awesome --- */
+.fa-solid {
+  color: #1303f0;
+  font-size: 1.3rem;
+}
+
+/* --- Responsive pour mobile --- */
+@media (max-width: 768px) {
+  .contact-info {
+    flex-direction: column;   /* sur mobile, repasse en colonne */
+    align-items: center;
+  }
+
+  .info-box {
+    width: 90%;
+  }
+}
+
+
+/* Formulaire */
+.contact-form {
+  width: 85%;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form h2 {
+  color: #004080;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #004080;
+}
+
+.btn {
+  display: block;
+  background: #fcbf49;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.3s;
+  margin: 0 auto;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #ffda79;
+}
+
+/* Pied de page */
+footer {
+  background: #00264d;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 60px;
+}
+
+footer .socials a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+footer .socials a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #003366;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    padding: 20px;
+    border-radius: 5px;
+    width: 60%;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+  }
+}

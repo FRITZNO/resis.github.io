@@ -1,0 +1,183 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f7f9fb;
+  color: #333;
+  padding-top: 80px;
+}
+
+/* Barre de navigation fixe */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #004080;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+  padding: 10px 0;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #ffd700;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* En-tête de page */
+.page-header {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 100px 20px 60px;
+}
+
+/* Introduction */
+.intro {
+  width: 85%;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.intro h2 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+.intro ul {
+  margin-left: 25px;
+  list-style-type: disc;
+}
+
+/* Section adhésion */
+.adhesion {
+  text-align: center;
+  background: #e6f0ff;
+  padding: 60px 20px;
+}
+
+.adhesion h2 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+.adhesion p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  font-size: 1.1rem;
+}
+
+.btn {
+  background: #fcbf49;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ffda79;
+}
+
+/* Section bénévolat */
+.benevolat {
+  width: 85%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.benevolat h2 {
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+.btn-secondary {
+  background: #004080;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #0059b3;
+}
+
+/* Pied de page */
+footer {
+  background: #00264d;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 60px;
+}
+
+footer .socials a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+footer .socials a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #003366;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    padding: 20px;
+    border-radius: 5px;
+    width: 60%;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
